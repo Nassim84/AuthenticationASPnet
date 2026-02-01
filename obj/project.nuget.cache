@@ -1,11 +1,12 @@
 {
   "version": 2,
-  "dgSpecHash": "Zo1bz0g5RDU=",
+  "dgSpecHash": "8egbFL2x4Gs=",
   "success": true,
   "projectFilePath": "C:\\Users\\belal\\Documents\\codage\\AuthentifcationComplete\\AuthentifcationComplete\\AuthentifcationComplete.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\belal\\.nuget\\packages\\azure.core\\1.35.0\\azure.core.1.35.0.nupkg.sha512",
     "C:\\Users\\belal\\.nuget\\packages\\azure.identity\\1.10.3\\azure.identity.1.10.3.nupkg.sha512",
+    "C:\\Users\\belal\\.nuget\\packages\\bcrypt.net-next\\4.0.3\\bcrypt.net-next.4.0.3.nupkg.sha512",
     "C:\\Users\\belal\\.nuget\\packages\\humanizer.core\\2.14.1\\humanizer.core.2.14.1.nupkg.sha512",
     "C:\\Users\\belal\\.nuget\\packages\\microsoft.aspnetcore.authentication.jwtbearer\\8.0.0\\microsoft.aspnetcore.authentication.jwtbearer.8.0.0.nupkg.sha512",
     "C:\\Users\\belal\\.nuget\\packages\\microsoft.bcl.asyncinterfaces\\6.0.0\\microsoft.bcl.asyncinterfaces.6.0.0.nupkg.sha512",
